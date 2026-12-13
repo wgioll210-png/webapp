@@ -19,3 +19,6 @@ function addExpense() {
     <button @click="addExpense">จ่ายเงิน 50 บาท</button>
   </div>
 </template>
+
+
+//adfadfa
